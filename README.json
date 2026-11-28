@@ -17,11 +17,11 @@
                 "id": 1411361734,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-27T00:36:13Z",
+                "last_commit": "2026-11-28T04:07:47Z",
                 "open_issues": 20,
                 "owner": "glimapp",
                 "repo": "glim",
-                "stars": 49,
+                "stars": 50,
                 "topics": [
                   "csv-viewer",
                   "desktop-app",
@@ -99,7 +99,7 @@
                     "open_issues": 467,
                     "owner": "yzhang-gh",
                     "repo": "vscode-markdown",
-                    "stars": 3295,
+                    "stars": 3294,
                     "topics": [
                       "markdown",
                       "vscode"
@@ -561,7 +561,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:09:46.247Z",
+    "last_updated": "2026-11-28T19:56:20.827Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A curated list of awesome and free resources about technical writing.",
