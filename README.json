@@ -17,7 +17,7 @@
                 "id": 1411361734,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-28T04:07:47Z",
+                "last_commit": "2026-11-28T22:29:35Z",
                 "open_issues": 20,
                 "owner": "glimapp",
                 "repo": "glim",
@@ -67,7 +67,7 @@
                     "open_issues": 210,
                     "owner": "shd101wyy",
                     "repo": "markdown-preview-enhanced",
-                    "stars": 4459,
+                    "stars": 4460,
                     "topics": [
                       "atom",
                       "atom-package",
@@ -99,7 +99,7 @@
                     "open_issues": 467,
                     "owner": "yzhang-gh",
                     "repo": "vscode-markdown",
-                    "stars": 3294,
+                    "stars": 3293,
                     "topics": [
                       "markdown",
                       "vscode"
@@ -123,7 +123,7 @@
                     "open_issues": 209,
                     "owner": "yzane",
                     "repo": "vscode-markdown-pdf",
-                    "stars": 1346,
+                    "stars": 1347,
                     "topics": [
                       "markdown",
                       "mermaid",
@@ -561,7 +561,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:56:20.827Z",
+    "last_updated": "2026-11-29T20:26:14.284Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A curated list of awesome and free resources about technical writing.",
